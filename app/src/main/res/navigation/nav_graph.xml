@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/musicListFragment">
+
+    <fragment
+        android:id="@+id/musicListFragment"
+        android:name="com.ruhidjavadoff.sadmusiqialar.ui.fragment.MusicListFragment"
+        android:label="@string/all_songs"
+        tools:layout="@layout/fragment_music_list">
+        <action
+            android:id="@+id/action_musicListFragment_to_playerFragment"
+            app:destination="@id/playerFragment"
+            app:enterAnim="@android:anim/fade_in"
+            app:exitAnim="@android:anim/fade_out" />
+        <action
+            android:id="@+id/action_musicListFragment_to_menuFragment"
+            app:destination="@id/menuFragment"
+            app:enterAnim="@android:anim/slide_in_left"
+            app:exitAnim="@android:anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/playerFragment"
+        android:name="com.ruhidjavadoff.sadmusiqialar.ui.fragment.PlayerFragment"
+        android:label="@string/now_playing"
+        tools:layout="@layout/fragment_player">
+        <action
+            android:id="@+id/action_playerFragment_to_musicListFragment"
+            app:destination="@id/musicListFragment"
+            app:enterAnim="@android:anim/fade_in"
+            app:exitAnim="@android:anim/fade_out"
+            app:popUpTo="@id/musicListFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/menuFragment"
+        android:name="com.ruhidjavadoff.sadmusiqialar.ui.fragment.MenuFragment"
+        android:label="@string/menu"
+        tools:layout="@layout/fragment_menu">
+        <action
+            android:id="@+id/action_menuFragment_to_musicListFragment"
+            app:destination="@id/musicListFragment"
+            app:enterAnim="@android:anim/slide_in_left"
+            app:exitAnim="@android:anim/slide_out_right"
+            app:popUpTo="@id/musicListFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+</navigation>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sadə Musiqi Çalar</string>
+
+    <!-- General strings -->
+    <string name="all_songs">Bütün Mahnılar</string>
+    <string name="now_playing">İndi çalınır</string>
+    <string name="unknown_artist">Naməlum ifaçı</string>
+    <string name="unknown_album">Naməlum albom</string>
+
+    <!-- Menu items -->
+    <string name="menu">Menyu</string>
+    <string name="settings">Tənzimləmələr</string>
+    <string name="about">Haqqında</string>
+    <string name="donate">Dəstək olmaq</string>
+
+    <!-- Player controls -->
+    <string name="play">Çal</string>
+    <string name="pause">Dayan</string>
+    <string name="next">Sonrakı</string>
+    <string name="previous">Əvvəlki</string>
+    <string name="shuffle">Qarışdır</string>
+    <string name="repeat">Təkrarla</string>
+    <string name="repeat_one">Birini təkrarla</string>
+
+    <!-- Notification strings -->
+    <string name="notification_channel_name">Musiqi oxutma</string>
+    <string name="notification_channel_description">Musiqi çaları idarə etmək üçün bildiriş</string>
+
+    <!-- Permissions -->
+    <string name="permission_required">İcazə tələb olunur</string>
+    <string name="storage_permission_message">Musiqi fayllarını oxumaq üçün yaddaş icazəsi lazımdır</string>
+    <string name="grant_permission">İcazə ver</string>
+    <string name="permission_denied">İcazə rədd edildi. Musiqini oxumaq üçün yaddaş icazəsi lazımdır.</string>
+
+    <!-- Error messages -->
+    <string name="no_music_found">Musiqi faylı tapılmadı</string>
+    <string name="error_playing_song">Mahnı çalınarkən xəta baş verdi</string>
+
+    <!-- About app -->
+    <string name="app_version">Versiya: 1.0</string>
+    <string name="developer">İnkişaf etdirən: Ruhid Javadoff</string>
+    <string name="copyright">© 2025 Sadə Musiqi Çalar</string>
+    <string name="thank_you">Tətbiqi istifadə etdiyiniz üçün təşəkkür edirik!</string>
+
+    <!-- Donation -->
+    <string name="donation_title">Dəstək olmaq</string>
+    <string name="donation_message">Sadə Musiqi Çalar layihəsini dəstəkləmək üçün ianə edin.</string>
+    <string name="donation_thanks">Dəstəyiniz üçün təşəkkür edirik!</string>
+</resources>
